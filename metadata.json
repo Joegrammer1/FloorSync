@@ -1,0 +1,8 @@
+
+{
+  "name": "FloorSync - Sample Manager",
+  "description": "A professional tool for flooring staff to manage sample check-outs using AI-powered label scanning.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
